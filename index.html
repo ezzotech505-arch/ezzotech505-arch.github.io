@@ -1,22 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EzzoTechnology | Official Developer Site</title>
-  <meta name="description" content="Official website of EzzoTechnology. High-performance, privacy-conscious Android utilities and applications.">
-  <link rel="stylesheet" href="./assets/css/style.css?v=20261028c">
+  <meta name="description" content="Official website of EzzoTechnology. High-performance, privacy-conscious Android emulators and developer utilities including Ezzo GBA Emulator, Ezzo DevLens, and Ezzo PS Emulator.">
+  <link rel="stylesheet" href="./assets/css/style.css?v=20261220a">
   <link rel="canonical" href="https://ezzotech505-arch.github.io/">
+  <script src="./assets/js/i18n.js?v=20261220a"></script>
 </head>
 <body>
 
   <header>
     <div class="container nav-bar">
       <a href="./" class="brand-logo">EzzoTechnology</a>
-      <ul class="nav-links">
-        <li><a href="#apps">Apps</a></li>
-        <li><a href="./support/">Support</a></li>
-        <li><a href="./privacy/">Privacy Policy</a></li>
+      <ul class="nav-links" style="align-items: center;">
+        <li><a href="#apps"><span data-lang-inline="en">Apps</span><span data-lang-inline="ja">アプリ一覧</span></a></li>
+        <li><a href="./support/"><span data-lang-inline="en">Support</span><span data-lang-inline="ja">サポート</span></a></li>
+        <li><a href="./privacy/"><span data-lang-inline="en">Privacy Policy</span><span data-lang-inline="ja">プライバシーポリシー</span></a></li>
+        <li><button type="button" class="lang-toggle" data-lang-toggle>日本語</button></li>
       </ul>
     </div>
   </header>
@@ -24,13 +26,23 @@
   <main>
     <section class="hero">
       <div class="container">
-        <h1>Performance, Privacy, and Precision.</h1>
+        <h1>
+          <span data-lang-inline="en">Performance, Privacy, and Precision.</span>
+          <span data-lang-inline="ja">高速・プライバシー重視・高精度な Android アプリ。</span>
+        </h1>
         <p>
-          We design and build secure, high-performance Android applications tailored for developers, power users, and everyday efficiency.
+          <span data-lang-inline="en">We design and build secure, high-performance Android applications tailored for gamers, developers, and power users.</span>
+          <span data-lang-inline="ja">レトロゲーム愛好家・開発者・パワーユーザー向けに、快適さとプライバシー保護を両立した Android アプリを開発しています。</span>
         </p>
         <div class="hero-cta">
-          <a href="#apps" class="btn btn-primary">Explore Products</a>
-          <a href="./support/" class="btn btn-secondary">Support &amp; Contact</a>
+          <a href="#apps" class="btn btn-primary">
+            <span data-lang-inline="en">Explore Products</span>
+            <span data-lang-inline="ja">アプリを見る</span>
+          </a>
+          <a href="./support/" class="btn btn-secondary">
+            <span data-lang-inline="en">Support &amp; Contact</span>
+            <span data-lang-inline="ja">サポート・お問い合わせ</span>
+          </a>
         </div>
       </div>
     </section>
@@ -38,11 +50,48 @@
     <section id="apps" class="section">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Released Apps</h2>
-          <p class="section-subtitle">A curated lineup of applications focused on speed, utility, and user control.</p>
+          <h2 class="section-title">
+            <span data-lang-inline="en">Released Apps</span>
+            <span data-lang-inline="ja">公開中のアプリ</span>
+          </h2>
+          <p class="section-subtitle">
+            <span data-lang-inline="en">A curated lineup of Android applications focused on speed, utility, and complete user control.</span>
+            <span data-lang-inline="ja">スピード・実用性・ユーザー主権を重視した Android アプリのラインナップです。</span>
+          </p>
         </div>
 
         <div class="apps-grid">
+          <!-- Ezzo GBA Emulator -->
+          <article class="app-card">
+            <div class="app-card-header">
+              <div class="app-icon" style="width: 44px; height: 44px; min-width: 44px; min-height: 44px; max-width: 44px; max-height: 44px; border-radius: 10px; overflow: hidden;">
+                <img src="./assets/images/ezzo-gba-icon.png" alt="Ezzo GBA Emulator Icon" width="44" height="44" style="width: 44px; height: 44px; object-fit: cover; display: block; border-radius: 10px;">
+              </div>
+              <div>
+                <h3 class="app-card-title">Ezzo GBA Emulator</h3>
+                <span class="app-card-category">Emulation / Gaming &bull; v1.2.3</span>
+              </div>
+            </div>
+            <div class="app-card-body">
+              <span data-lang-inline="en">Next-gen GBA emulator powered by the accurate mGBA core. Features 60-second rewind, 100% offline real-time screen translation, full physical gamepad navigation, GBA color correction, ZIP save backup, and 6 in-app languages.</span>
+              <span data-lang-inline="ja">高精度な mGBA コア採用の次世代 GBA エミュレータ。最大60秒リワインド、完全オフライン自動翻訳、物理ゲームパッド対応（ライブラリD-Pad操作含む）、実機カラー補正、セーブデータZIPバックアップ、アプリ内6言語切替に対応。</span>
+            </div>
+            <div class="app-tags">
+              <span class="tag tag-accent">mGBA &bull; 60s Rewind</span>
+              <span class="tag">Offline Translate</span>
+              <span class="tag">Gamepad Ready</span>
+              <span class="tag">ZIP Backup</span>
+            </div>
+            <div class="app-card-links" style="align-items: center; flex-wrap: wrap;">
+              <a href="https://play.google.com/store/apps/details?id=com.ezzogbaemu" target="_blank" rel="noopener" class="btn-play btn-play-sm">
+                <span data-lang-inline="en">Get on Google Play</span>
+                <span data-lang-inline="ja">Google Play で入手</span>
+              </a>
+              <a href="./apps/ezzo-gba/"><span data-lang-inline="en">Details &amp; Specs</span><span data-lang-inline="ja">詳細・仕様</span></a>
+              <a href="./apps/ezzo-gba/privacy/"><span data-lang-inline="en">Privacy Policy</span><span data-lang-inline="ja">プライバシー</span></a>
+            </div>
+          </article>
+
           <!-- Ezzo DevLens -->
           <article class="app-card">
             <div class="app-card-header">
@@ -55,41 +104,21 @@
               </div>
             </div>
             <div class="app-card-body">
-              An all-in-one diagnostic powerhouse for Android: SoC/ABI/OS hardware inspection, screen density &amp; DP calculation, on-device network diagnostics (Ping/DNS/TLS/HTTP/cURL generation), and app configuration analysis.
+              <span data-lang-inline="en">All-in-one device &amp; system info with on-device network diagnostics: SoC/ABI/OS inspection, screen DP metrics, TCP port scan, Ping, DNS, TLS certificate inspection, cURL generation, and Markdown/JSON export.</span>
+              <span data-lang-inline="ja">開発者・QA向けの総合端末＆ネットワーク診断ツール。SoC・ABI・画面DP計測に加え、ポートスキャン・Ping・DNS・TLS証明書検査・cURL生成・Markdown/JSON出力を端末内で完結。</span>
             </div>
             <div class="app-tags">
-              <span class="tag tag-accent">NetCheck Suite</span>
-              <span class="tag">Material 3</span>
+              <span class="tag tag-accent">Network Diagnostics</span>
+              <span class="tag">Device &amp; DP Info</span>
               <span class="tag">Jetpack Compose</span>
             </div>
-            <div class="app-card-links">
-              <a href="./apps/ezzo-devlens/">Details &amp; Specs</a>
-              <a href="./apps/ezzo-devlens/privacy/">Privacy Policy</a>
-            </div>
-          </article>
-
-          <!-- Ezzo GBA Emulator -->
-          <article class="app-card">
-            <div class="app-card-header">
-              <div class="app-icon" style="width: 44px; height: 44px; min-width: 44px; min-height: 44px; max-width: 44px; max-height: 44px; border-radius: 10px; overflow: hidden;">
-                <img src="./assets/images/ezzo-gba-icon.png" alt="Ezzo GBA Emulator Icon" width="44" height="44" style="width: 44px; height: 44px; object-fit: cover; display: block; border-radius: 10px;">
-              </div>
-              <div>
-                <h3 class="app-card-title">Ezzo GBA Emulator</h3>
-                <span class="app-card-category">Emulation / Gaming</span>
-              </div>
-            </div>
-            <div class="app-card-body">
-              A high-precision GBA emulator natively optimized for Android 15 and 16KB memory page size architecture. Equipped with low-latency audio via Google Oboe and real-time on-device text OCR.
-            </div>
-            <div class="app-tags">
-              <span class="tag tag-accent">16KB Page Size Ready</span>
-              <span class="tag">Oboe Low-Latency</span>
-              <span class="tag">ML Kit OCR</span>
-            </div>
-            <div class="app-card-links">
-              <a href="./apps/ezzo-gba/">Details &amp; Specs</a>
-              <a href="./apps/ezzo-gba/privacy/">Privacy Policy</a>
+            <div class="app-card-links" style="align-items: center; flex-wrap: wrap;">
+              <a href="https://play.google.com/store/apps/details?id=com.ezzodevlens" target="_blank" rel="noopener" class="btn-play btn-play-sm">
+                <span data-lang-inline="en">Get on Google Play</span>
+                <span data-lang-inline="ja">Google Play で入手</span>
+              </a>
+              <a href="./apps/ezzo-devlens/"><span data-lang-inline="en">Details &amp; Specs</span><span data-lang-inline="ja">詳細・仕様</span></a>
+              <a href="./apps/ezzo-devlens/privacy/"><span data-lang-inline="en">Privacy Policy</span><span data-lang-inline="ja">プライバシー</span></a>
             </div>
           </article>
 
@@ -105,16 +134,21 @@
               </div>
             </div>
             <div class="app-card-body">
-              A high-performance PlayStation 1 emulator featuring dual-core architecture (PCSX ReARMed &amp; Mednafen), low-latency audio via Google Oboe, CRT shaders, and SAF-compliant storage management.
+              <span data-lang-inline="en">A high-performance PlayStation 1 emulator featuring dual-core architecture (PCSX ReARMed &amp; Mednafen), low-latency audio via Google Oboe, CRT shaders, and SAF-compliant storage management.</span>
+              <span data-lang-inline="ja">PCSX ReARMed と Mednafen のデュアルコア切替に対応した高速 PlayStation 1 エミュレータ。Oboe 低遅延オーディオ、CRT シェーダー、SAF 準拠ストレージ管理を搭載。</span>
             </div>
             <div class="app-tags">
               <span class="tag tag-accent">Dual Core Engine</span>
               <span class="tag">Oboe Low-Latency</span>
               <span class="tag">CRT &amp; OpenGL ES</span>
             </div>
-            <div class="app-card-links">
-              <a href="./apps/ezzo-ps/">Details &amp; Specs</a>
-              <a href="./apps/ezzo-ps/privacy/">Privacy Policy</a>
+            <div class="app-card-links" style="align-items: center; flex-wrap: wrap;">
+              <a href="https://play.google.com/store/apps/details?id=com.ezzopsemu" target="_blank" rel="noopener" class="btn-play btn-play-sm">
+                <span data-lang-inline="en">Get on Google Play</span>
+                <span data-lang-inline="ja">Google Play で入手</span>
+              </a>
+              <a href="./apps/ezzo-ps/"><span data-lang-inline="en">Details &amp; Specs</span><span data-lang-inline="ja">詳細・仕様</span></a>
+              <a href="./apps/ezzo-ps/privacy/"><span data-lang-inline="en">Privacy Policy</span><span data-lang-inline="ja">プライバシー</span></a>
             </div>
           </article>
         </div>
@@ -125,10 +159,10 @@
   <footer>
     <div class="container">
       <ul class="footer-links">
-        <li><a href="./">Home</a></li>
-        <li><a href="#apps">Apps</a></li>
-        <li><a href="./support/">Support</a></li>
-        <li><a href="./privacy/">Privacy Policy</a></li>
+        <li><a href="./"><span data-lang-inline="en">Home</span><span data-lang-inline="ja">ホーム</span></a></li>
+        <li><a href="#apps"><span data-lang-inline="en">Apps</span><span data-lang-inline="ja">アプリ一覧</span></a></li>
+        <li><a href="./support/"><span data-lang-inline="en">Support</span><span data-lang-inline="ja">サポート</span></a></li>
+        <li><a href="./privacy/"><span data-lang-inline="en">Privacy Policy</span><span data-lang-inline="ja">プライバシーポリシー</span></a></li>
         <li><a href="https://github.com/ezzotech505-arch" target="_blank" rel="noopener">GitHub</a></li>
       </ul>
       <p>&copy; 2026 EzzoTechnology. All rights reserved.</p>

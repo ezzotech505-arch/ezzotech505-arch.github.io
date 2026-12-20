@@ -1,65 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ezzo GBA Emulator - Next-Gen GBA Emulator | EzzoTechnology</title>
-  <link rel="stylesheet" href="../../assets/css/style.css?v=20261028c">
+  <title>Ezzo GBA Emulator - mGBA Core, 60s Rewind &amp; Offline Translate | EzzoTechnology</title>
+  <meta name="description" content="Ezzo GBA Emulator for Android: mGBA core, 60-second rewind, 100% offline real-time OCR screen translation, physical gamepad support, GBA color correction, and ZIP save backup.">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=20261220a">
   <link rel="canonical" href="https://ezzotech505-arch.github.io/apps/ezzo-gba/">
+  <script src="../../assets/js/i18n.js?v=20261220a"></script>
 </head>
 <body>
 
   <header>
     <div class="container nav-bar">
       <a href="../../" class="brand-logo">EzzoTechnology</a>
-      <ul class="nav-links">
-        <li><a href="../../#apps">Apps</a></li>
-        <li><a href="../../support/">Support</a></li>
-        <li><a href="./privacy/">Privacy Policy</a></li>
+      <ul class="nav-links" style="align-items: center;">
+        <li><a href="../../#apps"><span data-lang-inline="en">Apps</span><span data-lang-inline="ja">アプリ一覧</span></a></li>
+        <li><a href="../../support/"><span data-lang-inline="en">Support</span><span data-lang-inline="ja">サポート</span></a></li>
+        <li><a href="./privacy/"><span data-lang-inline="en">Privacy Policy</span><span data-lang-inline="ja">プライバシーポリシー</span></a></li>
+        <li><button type="button" class="lang-toggle" data-lang-toggle>日本語</button></li>
       </ul>
     </div>
   </header>
 
   <main class="container">
     <div class="doc-content">
-      <div style="display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.5rem;">
+      <div style="display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.25rem;">
         <div class="app-detail-icon" style="width: 52px; height: 52px; min-width: 52px; min-height: 52px; max-width: 52px; max-height: 52px; border-radius: 12px; overflow: hidden;">
           <img src="../../assets/images/ezzo-gba-icon.png" alt="Ezzo GBA Emulator Icon" width="52" height="52" style="width: 52px; height: 52px; object-fit: cover; display: block; border-radius: 12px;">
         </div>
         <div>
           <h1 style="margin-bottom: 0.25rem;">Ezzo GBA Emulator</h1>
-          <span style="color: var(--accent-purple); font-weight: 600; font-size: 0.95rem;">16KB Memory Page Size Ready &bull; Low-Latency Next-Gen GBA Emulator</span>
+          <span style="color: var(--accent-purple); font-weight: 600; font-size: 0.95rem;">
+            <span data-lang-inline="en">mGBA Core &bull; 60s Rewind &bull; Offline Real-Time Translation</span>
+            <span data-lang-inline="ja">mGBAコア採用 &bull; 最大60秒リワインド &bull; 完全オフライン自動翻訳</span>
+          </span>
         </div>
       </div>
 
-      <div class="doc-meta">
-        <span>Package Name: <code>com.ezzotech.ezzogba</code></span> | 
-        <span>Version: 1.2.1</span> | 
-        <span>Target OS: Android 8.0 (API 26) or higher</span>
+      <div class="detail-cta-row">
+        <a href="https://play.google.com/store/apps/details?id=com.ezzogbaemu" target="_blank" rel="noopener" class="btn-play">
+          <span data-lang-inline="en">Download on Google Play</span>
+          <span data-lang-inline="ja">Google Play でダウンロード</span>
+        </a>
+        <a href="./privacy/" class="btn btn-secondary">
+          <span data-lang-inline="en">Privacy Policy</span>
+          <span data-lang-inline="ja">プライバシーポリシー</span>
+        </a>
       </div>
 
-      <h2>Overview</h2>
-      <p>
-        Ezzo GBA Emulator is a high-precision Game Boy Advance emulator natively optimized for Android 15 and 16KB memory page size architecture.
-        With cutting-edge NDK optimization and R8 minification, it delivers stellar frame rates, ultra-low audio latency, and power efficiency.
-      </p>
+      <div class="doc-meta">
+        <span>Package Name: <code>com.ezzogbaemu</code></span> |
+        <span>Version: 1.2.3</span> |
+        <span>Supported OS: Android 7.0 (API 24) or higher (Target SDK 36)</span>
+      </div>
 
-      <h2>Key Features</h2>
-      <ul>
-        <li><strong>Full 16KB Page Size Compliance</strong>: Conforms to Google Play's latest compatibility standards, running smoothly on current and future flagship devices.</li>
-        <li><strong>Oboe Ultra-Low Latency Audio</strong>: Powered by Google Oboe 1.9.3 to eliminate audio stutter and minimize output latency.</li>
-        <li><strong>ML Kit Real-Time OCR</strong>: Instant on-device text recognition for in-game dialogs, aiding seamless translation and reading.</li>
-        <li><strong>Safe Storage Access (SAF)</strong>: Fully adheres to Android's Storage Access Framework, giving you complete ownership over ROMs and save states without invasive storage permissions.</li>
-      </ul>
+      <div data-lang-block="en">
+        <h2>Overview</h2>
+        <p>
+          Ezzo GBA Emulator combines the high compatibility of the mGBA core with modern conveniences—including 60-second gameplay rewind, 100% offline on-device OCR screen translation, full physical gamepad navigation, and one-tap ZIP save backups.
+          Built natively for modern Android devices with 16KB memory page size compliance and Google Oboe low-latency audio.
+        </p>
 
-      <h2>Links</h2>
+        <h2>Key Features</h2>
+        <ul>
+          <li><strong>Accurate mGBA Core &amp; Oboe Audio</strong>: Smooth 60fps performance with ultra-low latency audio (Google Oboe 1.9.3) and 16KB memory page size compliance.</li>
+          <li><strong>60-Second Rewind</strong>: Missed a jump or boss attack? Step back up to 60 seconds anytime with a single tap.</li>
+          <li><strong>100% Offline Real-Time Auto-Translate</strong>: Select any text region on screen for instant on-device OCR and translation (Japanese, English, Chinese, Korean, Spanish, French, German, Italian)—no cloud upload required.</li>
+          <li><strong>Full Physical Gamepad Support</strong>: Navigate your entire library with D-Pad, launch titles without touching the screen, customize button mappings, and auto-hide virtual controls when a controller is connected.</li>
+          <li><strong>Authentic Visual Shaders</strong>: GBA Color Correction, CRT Scanlines, LCD Grid, and Pixel-Perfect Integer Scaling.</li>
+          <li><strong>Save Anywhere &amp; ZIP Backup</strong>: 10 save slots with screenshots, Quick Save/Load, Auto-Resume, and one-tap ZIP export/import for all saves and cheats.</li>
+          <li><strong>Smart Library &amp; 6 In-App Languages</strong>: Automatic cover art fetching, custom covers, Favorites, sorting, and instant switching across English, Japanese, Spanish, Portuguese (Brazil), Simplified Chinese, and Korean.</li>
+          <li><strong>Safe Storage Access (SAF) &amp; Lifetime PRO</strong>: No invasive "All Files Access" permission required. Optional one-time PRO upgrade (no subscription) removes all ads and unlocks unlimited Rewind, Auto-Translate, Cheats, and Performance HUD.</li>
+        </ul>
+
+        <h2>Notice</h2>
+        <p>No game ROMs or BIOS files are included with this application. Please use legal backups of games you own.</p>
+      </div>
+
+      <div data-lang-block="ja">
+        <h2>概要</h2>
+        <p>
+          Ezzo GBA Emulator は、高精度な mGBA コアをベースに、最大60秒リワインド・完全オフライン自動翻訳・物理ゲームパッドによるライブラリ操作・ZIP 一括セーブバックアップを備えた次世代 GBA エミュレータです。
+          16KB メモリページサイズ対応と Google Oboe 低遅延オーディオにより、最新の Android 端末やゲーミングハンドヘルドでも滑らかに動作します。
+        </p>
+
+        <h2>主な機能</h2>
+        <ul>
+          <li><strong>高精度 mGBA コア &amp; Oboe 低遅延オーディオ</strong>: 高い互換性と滑らかな 60fps 動作、16KB メモリページサイズ準拠。</li>
+          <li><strong>最大60秒リワインド（巻き戻し）</strong>: アクションや RPG でのミスも、ワンタップで最大60秒前まで瞬時に巻き戻せます。</li>
+          <li><strong>完全オフライン・リアルタイム自動翻訳</strong>: 画面上のテキスト範囲を指定するだけで端末内（ローカル）で即座に翻訳。海外ソフトも通信不要で楽しめます。</li>
+          <li><strong>物理ゲームパッド完全対応</strong>: Bluetooth / USB コントローラでのプレイはもちろん、ライブラリ画面のタイトル選択・起動まで方向キーで完結。接続時の仮想パッド自動非表示にも対応。</li>
+          <li><strong>多彩な映像シェーダー</strong>: GBA 実機カラー補正、CRT スキャンライン、LCD グリッド、整数スケーリング。</li>
+          <li><strong>どこでもセーブ &amp; ZIP 一括バックアップ</strong>: 10スロットセーブ、クイックセーブ／ロード、自動レジューム、機種変更時に便利な ZIP バックアップ・復元に対応。</li>
+          <li><strong>スマートなライブラリ &amp; アプリ内6言語対応</strong>: カバーアート自動取得、お気に入り・並び替えに加え、日本語・英語・スペイン語・ポルトガル語・中国語・韓国語を左メニューから即座に切替可能。</li>
+          <li><strong>SAF 準拠ストレージ &amp; 買い切り PRO 版</strong>: 広範なストレージ権限不要。1回限りの買い切り（サブスクなし）で広告非表示および全 PRO 機能を無制限に解放できます。</li>
+        </ul>
+
+        <h2>ご注意</h2>
+        <p>本アプリにゲームソフト（ROM ファイル）および BIOS ファイルは含まれておりません。ご自身で所有する正規のバックアップデータをご利用ください。</p>
+      </div>
+
+      <h2><span data-lang-inline="en">Links</span><span data-lang-inline="ja">関連リンク</span></h2>
       <ul>
-        <li><a href="./privacy/">Ezzo GBA Emulator Privacy Policy</a></li>
-        <li><a href="../../support/">Support &amp; Contact Desk</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.ezzogbaemu" target="_blank" rel="noopener">Google Play Store (Ezzo GBA Emulator)</a></li>
+        <li><a href="./privacy/"><span data-lang-inline="en">Ezzo GBA Emulator Privacy Policy</span><span data-lang-inline="ja">Ezzo GBA Emulator プライバシーポリシー</span></a></li>
+        <li><a href="../../support/"><span data-lang-inline="en">Support &amp; Contact Desk</span><span data-lang-inline="ja">サポート・お問い合わせ</span></a></li>
       </ul>
 
       <div style="margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 1rem;">
-        <a href="../../">&larr; Back to EzzoTechnology Home</a>
+        <a href="../../">&larr; <span data-lang-inline="en">Back to EzzoTechnology Home</span><span data-lang-inline="ja">EzzoTechnology ホームへ戻る</span></a>
       </div>
     </div>
   </main>

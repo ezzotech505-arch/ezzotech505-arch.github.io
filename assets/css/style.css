@@ -425,3 +425,73 @@ footer {
     margin: 1.5rem auto;
   }
 }
+
+
+/* Play Store CTA & Language Switcher (v20261220) */
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-light);
+  background: rgba(31, 41, 55, 0.8);
+  color: var(--text-primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.lang-toggle:hover {
+  border-color: var(--accent-cyan);
+  background: rgba(6, 182, 212, 0.14);
+}
+
+.btn-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.2rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #10b981, #06b6d4);
+  color: #041318 !important;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none !important;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.btn-play:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+  text-decoration: none !important;
+}
+
+.btn-play-sm {
+  padding: 0.42rem 0.85rem;
+  font-size: 0.82rem;
+  border-radius: var(--radius-sm);
+}
+
+.detail-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0 1.75rem;
+}
+
+[data-lang-block] {
+  display: none;
+}
+
+html[data-lang="en"] [data-lang-block="en"],
+html[data-lang="ja"] [data-lang-block="ja"] {
+  display: block;
+}
+
+html[data-lang="en"] [data-lang-inline="ja"],
+html[data-lang="ja"] [data-lang-inline="en"] {
+  display: none;
+}
